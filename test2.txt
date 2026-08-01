@@ -1,0 +1,6 @@
+Project Notes
+
+- Repository created successfully.
+- First pull request completed.
+- Creating a second pull request.
+- Learning GitHub workflow step by step.
