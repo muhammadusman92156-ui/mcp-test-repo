@@ -1,0 +1,10 @@
+# MCP Test Repository
+
+This repository is created for learning GitHub pull requests.
+
+Goals:
+- Learn branches
+- Learn pull requests
+- Test MCP PR Reviewer workflow
+
+Created by: Muhammad Usman
