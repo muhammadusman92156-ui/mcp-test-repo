@@ -1,5 +1,7 @@
 # MCP Test Repository
 
+This is a new update to trigger a fresh pull request.
+
 This repository is created for learning GitHub pull requests.
 
 Goals:
